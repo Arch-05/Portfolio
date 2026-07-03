@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Archana Vhandre | Software Developer</title>
+  <meta name="description" content="Portfolio of Archana Vhandre — Final Year Computer Science Engineering Student, aspiring Software Engineer specializing in Java, Full Stack Development and Problem Solving." />
+  <meta name="theme-color" content="#0F172A" />
+
+  <!-- Fonts: Outfit (display) + Poppins (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================= -->
+  <!-- LOADING SCREEN (plays once)   -->
+  <!-- ============================= -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <p class="loader__typing" id="loaderTyping"></p>
+      <h1 class="loader__name" id="loaderName">
+        <span class="loader__name-line" data-word="ARCHANA"></span>
+        <span class="loader__name-line" data-word="VHANDRE"></span>
+      </h1>
+    </div>
+    <div class="loader__bar"><span></span></div>
+  </div>
+
+  <!-- ============================= -->
+  <!-- SCROLL PROGRESS INDICATOR     -->
+  <!-- ============================= -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Cursor glow (desktop only, decorative) -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ============================= -->
+  <!-- NAVIGATION                    -->
+  <!-- ============================= -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner container">
+      <a href="#home" class="navbar__logo" aria-label="Archana Vhandre — home">
+        <span class="navbar__logo-mark">&lt;/&gt;</span>
+        <span class="navbar__logo-name">Archana</span>
+      </a>
+
+      <nav class="navbar__nav" id="navMenu">
+        <ul class="navbar__list">
+          <li><a href="#home" class="navbar__link active" data-nav>Home</a></li>
+          <li><a href="#about" class="navbar__link" data-nav>About</a></li>
+          <li><a href="#skills" class="navbar__link" data-nav>Skills</a></li>
+          <li><a href="#projects" class="navbar__link" data-nav>Projects</a></li>
+          <li><a href="#education" class="navbar__link" data-nav>Education</a></li>
+          <li><a href="#internship" class="navbar__link" data-nav>Internship</a></li>
+          <li><a href="#achievements" class="navbar__link" data-nav>Achievements</a></li>
+          <li><a href="#certificates" class="navbar__link" data-nav>Certificates</a></li>
+          <li><a href="#contact" class="navbar__link" data-nav>Contact</a></li>
+        </ul>
+        <span class="navbar__indicator" id="navIndicator" aria-hidden="true"></span>
+      </nav>
+
+      <div class="navbar__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="assets/resume.pdf" class="btn btn--sm btn--primary" download>Resume</a>
+        <button class="navbar__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============================= -->
+    <!-- HERO SECTION                  -->
+    <!-- ============================= -->
+    <section id="home" class="hero section">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__gradient"></div>
+        <div class="hero__particles" id="heroParticles"></div>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__content" data-reveal="fade-right">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1 class="hero__title">
+            Archana <span class="grad-text">Vhandre</span>
+          </h1>
+          <p class="hero__subtitle">Software Developer</p>
+          <p class="hero__subtitle hero__subtitle--muted">Final Year Computer Science Engineering Student</p>
+          <p class="hero__desc">
+            Passionate about software development, problem solving, and building user-friendly
+            web applications. Currently improving Java, DSA, SQL and Full Stack Development
+            while preparing for software engineering roles.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary btn--ripple">View Projects</a>
+            <a href="assets/resume.pdf" class="btn btn--secondary btn--ripple" download>Download Resume</a>
+            <a href="#contact" class="btn btn--outline btn--ripple">Contact Me</a>
+          </div>
+
+          <div class="hero__socials">
+            <a href="https://github.com/Archu542005" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.98 5.24.98 11.52c0 4.99 3.24 9.22 7.73 10.72.56.1.77-.24.77-.54 0-.27-.01-1.16-.02-2.1-3.14.68-3.8-1.34-3.8-1.34-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.51-.29-5.15-1.26-5.15-5.6 0-1.24.44-2.25 1.16-3.04-.12-.29-.5-1.44.11-3 0 0 .95-.3 3.11 1.16a10.8 10.8 0 0 1 5.66 0c2.16-1.46 3.11-1.16 3.11-1.16.61 1.56.23 2.71.11 3 .72.79 1.16 1.8 1.16 3.04 0 4.35-2.65 5.31-5.17 5.59.4.35.76 1.04.76 2.1 0 1.52-.01 2.74-.01 3.11 0 .3.2.65.78.54A11.03 11.03 0 0 0 23.02 11.5C23.02 5.24 18.27.5 12 .5Z"/></svg>
+            </a>
+            <a href="www.linkedin.com/in/archana-v-98332b258" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.78C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.78 24h20.44c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
+            </a>
+           
+            <a href="mailto:archanavhandre05@example.com" class="social-icon" aria-label="Email">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Developer illustration (no photograph) -->
+        <div class="hero__visual" data-reveal="fade-left">
+          <div class="dev-illustration">
+            <svg viewBox="0 0 480 480" class="dev-illustration__svg" role="img" aria-label="Developer illustration">
+              <defs>
+                <linearGradient id="gradBlue" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#2563EB"/>
+                  <stop offset="1" stop-color="#38BDF8"/>
+                </linearGradient>
+              </defs>
+              <circle cx="240" cy="240" r="190" fill="url(#gradBlue)" opacity="0.08"/>
+              <circle cx="240" cy="240" r="140" fill="none" stroke="url(#gradBlue)" stroke-width="1.5" opacity="0.35"/>
+              <!-- laptop -->
+              <rect x="140" y="230" width="200" height="130" rx="14" fill="rgba(255,255,255,0.04)" stroke="url(#gradBlue)" stroke-width="2"/>
+              <rect x="158" y="248" width="164" height="96" rx="6" fill="#0F172A" stroke="rgba(255,255,255,0.08)"/>
+              <rect x="110" y="358" width="260" height="14" rx="7" fill="rgba(255,255,255,0.06)"/>
+              <!-- code lines -->
+              <rect x="172" y="262" width="60" height="6" rx="3" fill="#38BDF8"/>
+              <rect x="172" y="276" width="90" height="6" rx="3" fill="#2563EB"/>
+              <rect x="172" y="290" width="40" height="6" rx="3" fill="#0EA5E9"/>
+              <rect x="182" y="304" width="70" height="6" rx="3" fill="#38BDF8"/>
+              <rect x="172" y="318" width="100" height="6" rx="3" fill="rgba(255,255,255,0.25)"/>
+              <!-- floating tags -->
+              <g class="float-slow">
+                <rect x="60" y="120" width="72" height="30" rx="8" fill="rgba(37,99,235,0.12)" stroke="#2563EB"/>
+                <text x="96" y="140" text-anchor="middle" font-size="13" fill="#38BDF8" font-family="monospace">&lt;/&gt;</text>
+              </g>
+              <g class="float-med">
+                <rect x="330" y="90" width="90" height="30" rx="8" fill="rgba(14,165,233,0.12)" stroke="#0EA5E9"/>
+                <text x="375" y="110" text-anchor="middle" font-size="12" fill="#38BDF8" font-family="monospace">Java</text>
+              </g>
+              <g class="float-fast">
+                <rect x="350" y="270" width="80" height="30" rx="8" fill="rgba(56,189,248,0.12)" stroke="#38BDF8"/>
+                <text x="390" y="290" text-anchor="middle" font-size="12" fill="#38BDF8" font-family="monospace">SQL</text>
+              </g>
+              <g class="float-med" style="animation-delay:.6s">
+                <rect x="40" y="300" width="90" height="30" rx="8" fill="rgba(37,99,235,0.12)" stroke="#2563EB"/>
+                <text x="85" y="320" text-anchor="middle" font-size="12" fill="#38BDF8" font-family="monospace">{ }</text>
+              </g>
+              <!-- particles -->
+              <circle cx="90" cy="380" r="3" fill="#38BDF8" class="twinkle"/>
+              <circle cx="410" cy="180" r="3" fill="#2563EB" class="twinkle" style="animation-delay:.4s"/>
+              <circle cx="420" cy="360" r="2.5" fill="#0EA5E9" class="twinkle" style="animation-delay:.8s"/>
+              <circle cx="60" cy="200" r="2.5" fill="#38BDF8" class="twinkle" style="animation-delay:1.2s"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============================= -->
+    <!-- ABOUT ME                      -->
+    <!-- ============================= -->
+    <section id="about" class="about section">
+      <div class="container">
+        <p class="section-eyebrow" data-reveal="fade-up">Get To Know Me</p>
+        <h2 class="section-title" data-reveal="fade-up">About Me</h2>
+
+        <div class="about__grid">
+          <div class="about__image" data-reveal="fade-right">
+            <div class="glass-card about__image-card">
+              <svg viewBox="0 0 300 340" class="about__portrait" role="img" aria-label="Illustrated portrait placeholder">
+                <defs>
+                  <linearGradient id="portraitGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#2563EB"/>
+                    <stop offset="1" stop-color="#0EA5E9"/>
+                  </linearGradient>
+                </defs>
+                <rect width="300" height="340" rx="20" fill="rgba(255,255,255,0.03)"/>
+                <circle cx="150" cy="130" r="62" fill="url(#portraitGrad)" opacity="0.18"/>
+                <circle cx="150" cy="118" r="46" fill="none" stroke="url(#portraitGrad)" stroke-width="2.5"/>
+                <path d="M90 270c8-42 44-64 60-64s52 22 60 64" fill="none" stroke="url(#portraitGrad)" stroke-width="2.5"/>
+                <text x="150" y="310" text-anchor="middle" font-family="Outfit, sans-serif" font-size="16" fill="#CBD5E1">Web Developer</text>
+              </svg>
+            </div>
+          
+          </div>
+
+          <div class="about__content" data-reveal="fade-left">
+            <p class="about__text">
+              I'm Archana Vhandre, a final-year Computer Science Engineering student who enjoys turning
+              ideas into clean, working software. I care about writing code that is simple, readable, and
+              genuinely useful — and I'm most energized when a project pushes me to learn something new
+              along the way.
+            </p>
+            <p class="about__text">
+              My current focus is strengthening my fundamentals in Java and Web development &amp;
+              while building full-stack projects with PHP, MySQL and modern front-end practices. I'm
+              actively preparing for software engineering roles and internship opportunities.
+            </p>
+
+            <ul class="about__details">
+              <li><span>Name</span><strong>Archana Vhandre</strong></li>
+              <li><span>Location</span><strong>India</strong></li>
+              <li><span>Education</span><strong>B.Tech, Computer Science Engineering</strong></li>
+              <li><span>Languages Known</span><strong>Kannada, Marathi, Hindi, English</strong></li>
+              <li><span>Email</span><strong>archanavhandre05@example.com</strong></li>
+            </ul>
+
+            <div class="about__objective">
+              <h3>Career Objective</h3>
+              <p>
+                To secure a challenging Web developer role where I can apply my skills in HTML5,CSS3, JS, React
+                full-stack development, impactful Websites —
+                while continuously learning from experienced engineers and growing into a well-rounded
+                developer.
+              </p>
+            </div>
+
+            <a href="assets/resume.pdf" class="btn btn--primary btn--ripple" download>Download Resume</a>
+          </div>
+        </div>
+
+        <!-- Stat cards -->
+     
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- SKILLS                        -->
+    <!-- ============================= -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <p class="section-eyebrow" data-reveal="fade-up">What I Work With</p>
+        <h2 class="section-title" data-reveal="fade-up">Skills</h2>
+
+        <div class="skills__categories" data-reveal="fade-up">
+          <!-- Programming Languages -->
+          <div class="skill-group">
+            <h3 class="skill-group__title">Programming Languages</h3>
+            <div class="skills-grid">
+              <div class="glass-card skill-card">
+                <span class="skill-card__icon">☕</span>
+                <span class="skill-card__name">Java</span>
+                <div class="progress"><div class="progress__bar" data-progress="80"></div></div>
+              </div>
+              <div class="glass-card skill-card">
+                <span class="skill-card__icon">🐍</span>
+                <span class="skill-card__name">Python</span>
+                <div class="progress"><div class="progress__bar" data-progress="70"></div></div>
+              </div>
+              <div class="glass-card skill-card">
+                <span class="skill-card__icon">JS</span>
+                <span class="skill-card__name">JavaScript</span>
+                <div class="progress"><div class="progress__bar" data-progress="72"></div></div>
+              </div>
+              <div class="glass-card skill-card">
+                <span class="skill-card__icon">🐘</span>
+                <span class="skill-card__name">PHP</span>
+                <div class="progress"><div class="progress__bar" data-progress="68"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frontend -->
+          <div class="skill-group">
+            <h3 class="skill-group__title">Frontend</h3>
+            <div class="skills-grid">
+              <div class="glass-card skill-card">
+                <span class="skill-card__icon">🌐</span>
+                <span class="skill-card__name">HTML</span>
+                <div class="progress"><div class="progress__bar" data-progress="90"></div></div>
+              </div>
+              <div class="glass-card skill-card">
+                <span class="skill-card__icon">🎨</span>
+                <span class="skill-card__name">CSS</span>
+                <div class="progress"><div class="progress__bar" data-progress="85"></div></div>
+              </div>
+               <div class="glass-card skill-card">
+                <span class="skill-card__icon">🎨</span>
+                <span class="skill-card__name">React</span>
+                <div class="progress"><div class="progress__bar" data-progress="85"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend / Database -->
+          <div class="skill-group">
+            <h3 class="skill-group__title">Backend &amp; Database</h3>
+            <div class="skills-grid">
+              <div class="glass-card skill-card">
+                <span class="skill-card__icon">🗄️</span>
+                <span class="skill-card__name">MySQL</span>
+                <div class="progress"><div class="progress__bar" data-progress="75"></div></div>
+              </div>
+              <div class="glass-card skill-card">
+                <span class="skill-card__icon">🧮</span>
+                <span class="skill-card__name">SQL</span>
+                <div class="progress"><div class="progress__bar" data-progress="75"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="skill-group">
+            <h3 class="skill-group__title">Tools</h3>
+            <div class="skills-grid">
+              <div class="glass-card skill-card">
+                <span class="skill-card__icon">🌿</span>
+                <span class="skill-card__name">Git</span>
+                <div class="progress"><div class="progress__bar" data-progress="78"></div></div>
+              </div>
+              <div class="glass-card skill-card">
+                <span class="skill-card__icon">🐙</span>
+                <span class="skill-card__name">GitHub</span>
+                <div class="progress"><div class="progress__bar" data-progress="80"></div></div>
+              </div>
+              <div class="glass-card skill-card">
+                <span class="skill-card__icon">🧩</span>
+                <span class="skill-card__name">VS Code</span>
+                <div class="progress"><div class="progress__bar" data-progress="88"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Currently Learning -->
+        <div class="currently-learning" data-reveal="fade-up">
+          <h3 class="skill-group__title">Currently Learning</h3>
+          <div class="learning-grid">
+            <div class="glass-card learning-card">
+              <span class="learning-card__icon">☕</span>
+              <div class="learning-card__body">
+                <h4>Java</h4>
+                <p>Currently improving through daily practice.</p>
+                <div class="progress"><div class="progress__bar" data-progress="80"></div></div>
+              </div>
+            </div>
+            <div class="glass-card learning-card">
+              <span class="learning-card__icon">🧠</span>
+              <div class="learning-card__body">
+                <h4>Data Structures &amp; Algorithms</h4>
+                <p>Currently improving through daily practice.</p>
+                <div class="progress"><div class="progress__bar" data-progress="55"></div></div>
+              </div>
+            </div>
+            <div class="glass-card learning-card">
+              <span class="learning-card__icon">🗄️</span>
+              <div class="learning-card__body">
+                <h4>SQL</h4>
+                <p>Currently improving through daily practice.</p>
+                <div class="progress"><div class="progress__bar" data-progress="70"></div></div>
+              </div>
+            </div>
+            <div class="glass-card learning-card">
+              <span class="learning-card__icon">🌿</span>
+              <div class="learning-card__body">
+                <h4>Git &amp; GitHub</h4>
+                <p>Currently improving through daily practice.</p>
+                <div class="progress"><div class="progress__bar" data-progress="75"></div></div>
+              </div>
+            </div>
+            <div class="glass-card learning-card">
+              <span class="learning-card__icon">🧩</span>
+              <div class="learning-card__body">
+                <h4>Problem Solving</h4>
+                <p>Currently improving through daily practice.</p>
+                <div class="progress"><div class="progress__bar" data-progress="60"></div></div>
+              </div>
+            </div>
+            <div class="glass-card learning-card">
+              <span class="learning-card__icon">🔗</span>
+              <div class="learning-card__body">
+                <h4>REST APIs</h4>
+                <p>Currently improving through daily practice.</p>
+                <div class="progress"><div class="progress__bar" data-progress="50"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Learning Journey Roadmap -->
+        <div class="learning-journey" data-reveal="fade-up">
+          <h3 class="skill-group__title">My Learning Journey</h3>
+          <ul class="roadmap">
+            <li class="roadmap__item roadmap__item--done"><span class="roadmap__status">✅</span>HTML, CSS, JavaScript</li>
+            <li class="roadmap__item roadmap__item--done"><span class="roadmap__status">✅</span>PHP &amp; MySQL</li>
+            <li class="roadmap__item roadmap__item--done"><span class="roadmap__status">✅</span>Java Basics</li>
+            <li class="roadmap__item roadmap__item--current"><span class="roadmap__status">🔄</span>Data Structures &amp; Algorithms</li>
+            <li class="roadmap__item roadmap__item--current"><span class="roadmap__status">🔄</span>SQL</li>
+            <li class="roadmap__item roadmap__item--current"><span class="roadmap__status">🔄</span>Git &amp; GitHub</li>
+            <li class="roadmap__item roadmap__item--next"><span class="roadmap__status">⏳</span>Full Stack Development</li>
+          </ul>
+        </div>
+
+        <!-- Soft skills -->
+     
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- INTERNSHIP                    -->
+    <!-- ============================= -->
+    <section id="internship" class="internship section">
+      <div class="container">
+        <p class="section-eyebrow" data-reveal="fade-up">Experience</p>
+        <h2 class="section-title" data-reveal="fade-up">Internship</h2>
+
+        <div class="glass-card internship-card" data-reveal="fade-up">
+          <span class="internship-card__icon">🎯</span>
+          <h2>Advanced Web Development Intern</h2>
+          <h4>Dream Technology, Solapur | July 2023</h4>
+          <p>
+          Completed a 3-week internship in Advanced Web Development.
+          Built responsive web pages using HTML, CSS, and JavaScript.
+          Enhanced problem-solving and front-end development skills through practical projects.
+          </p>
+          <div class="internship-card__actions">
+            <a href="assets/internship.png" class="btn btn--primary btn--ripple" download>View Certificate</a>
+            <a href="#contact" class="btn btn--outline btn--ripple">Contact Me</a>
+            <a href="www.linkedin.com/in/archana-v-98332b258" target="_blank" rel="noopener" class="btn btn--secondary btn--ripple">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- FEATURED PROJECTS             -->
+    <!-- ============================= -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <p class="section-eyebrow" data-reveal="fade-up">My Work</p>
+        <h2 class="section-title" data-reveal="fade-up">Featured Projects</h2>
+
+        <div class="projects__controls" data-reveal="fade-up">
+          <div class="projects__filters" id="projectFilters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="java">Java</button>
+            <button class="filter-btn" data-filter="php">PHP</button>
+            <button class="filter-btn" data-filter="frontend">Frontend</button>
+          </div>
+          <div class="projects__search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+            <input type="text" id="projectSearch" placeholder="Search projects..." aria-label="Search projects" />
+          </div>
+        </div>
+
+        <div class="projects__grid" id="projectsGrid">
+
+          <article class="project-card" data-category="web php" data-reveal="fade-up">
+            <div class="project-card__inner">
+              <div class="project-card__thumb">
+                <svg viewBox="0 0 400 220" class="project-thumb-svg"><rect width="400" height="220" fill="rgba(37,99,235,.08)"/><rect x="20" y="20" width="360" height="26" rx="6" fill="rgba(255,255,255,.06)"/><rect x="20" y="60" width="160" height="140" rx="8" fill="rgba(56,189,248,.12)"/><rect x="200" y="60" width="180" height="60" rx="8" fill="rgba(37,99,235,.14)"/><rect x="200" y="132" width="180" height="68" rx="8" fill="rgba(14,165,233,.12)"/></svg>
+                <span class="project-card__badge">Frontend</span>
+              </div>
+              <div class="project-card__body">
+                <h3>Weather Application</h3>
+                <p>Developed a responsive Weather Forecast Application that allows users to search for the current weather 
+                  conditions of any city worldwide. The application fetches real-time weather data using a weather API and enables 
+                  users to save their favorite cities for quick access.
+                   It provides accurate weather information through a clean and user-friendly interface.</p>
+                <div class="project-card__tech">
+                  <span class="tech-badge">HTML</span>
+                  <span class="tech-badge">CSS</span>
+                  <span class="tech-badge">Javascrip</span>
+                </div>
+                <div class="project-card__actions">
+                  <a href="https://github.com/Arch-05/AI-Weather-App" class="btn btn--sm btn--outline" target="_blank" rel="noopener">GitHub</a>
+                  <a href="https://arch-05.github.io/AI-Weather-App/" class="btn btn--sm btn--secondary" target="_blank" rel="noopener">Live Demo</a>
+                  <button class="btn btn--sm btn--primary" data-view-details>View Details</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web java" data-reveal="fade-up">
+            <div class="project-card__inner">
+              <div class="project-card__thumb">
+                <svg viewBox="0 0 400 220" class="project-thumb-svg"><rect width="400" height="220" fill="rgba(14,165,233,.08)"/><circle cx="120" cy="110" r="60" fill="rgba(37,99,235,.15)"/><rect x="210" y="60" width="170" height="20" rx="6" fill="rgba(255,255,255,.08)"/><rect x="210" y="92" width="140" height="14" rx="6" fill="rgba(56,189,248,.18)"/><rect x="210" y="118" width="160" height="14" rx="6" fill="rgba(56,189,248,.12)"/></svg>
+                <span class="project-card__badge">Frontend</span>
+              </div>
+              <div class="project-card__body">
+                <h3>Simple To-Do List</h3>
+                <p>Developed a responsive To-Do List application that helps users efficiently manage daily tasks. 
+                  The application supports complete CRUD (Create, Read, Update, Delete) operations, 
+                  allowing users to add, view, edit, and remove tasks. 
+                  It provides a simple and intuitive interface for organizing work and improving productivity.</p>
+                <div class="project-card__tech">
+                  <span class="tech-badge">HTML</span>
+                  <span class="tech-badge">CSS</span>
+                  <span class="tech-badge">Javascrip</span>
+                </div>
+                <div class="project-card__actions">
+                  <a href="https://github.com/Arch-05/To-Do-list" class="btn btn--sm btn--outline" target="_blank" rel="noopener">GitHub</a>
+                  <a href="https://arch-05.github.io/To-Do-list/" class="btn btn--sm btn--secondary" target="_blank" rel="noopener">Live Demo</a>
+                  <button class="btn btn--sm btn--primary" data-view-details>View Details</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web frontend" data-reveal="fade-up">
+            <div class="project-card__inner">
+              <div class="project-card__thumb">
+                <svg viewBox="0 0 400 220" class="project-thumb-svg"><rect width="400" height="220" fill="rgba(37,99,235,.08)"/><rect x="150" y="30" width="100" height="160" rx="16" fill="rgba(255,255,255,.05)" stroke="#2563EB"/><rect x="165" y="55" width="70" height="8" rx="4" fill="#38BDF8"/><rect x="165" y="75" width="50" height="8" rx="4" fill="#0EA5E9"/></svg>
+                <span class="project-card__badge">Frontend</span>
+              </div>
+              <div class="project-card__body">
+                <h3>Responsive Login Page</h3>
+                <p>Designed and developed a responsive Login Page using HTML, Vanilla CSS, and JavaScript. 
+                  The interface adapts seamlessly to different screen sizes, providing a clean and user-friendly authentication experience.
+                   Implemented client-side form validation to ensure accurate user input before submission.</p>
+                <div class="project-card__tech">
+                  <span class="tech-badge">HTML5</span>
+                  <span class="tech-badge">Vanilla CSS</span>
+                  <span class="tech-badge">JavaScript</span>
+                </div>
+                <div class="project-card__actions">
+                  <a href="https://github.com/Arch-05/responsive-login-page" class="btn btn--sm btn--outline" target="_blank" rel="noopener">GitHub</a>
+                  <a href="https://arch-05.github.io/responsive-login-page/" class="btn btn--sm btn--secondary" target="_blank" rel="noopener">Live Demo</a>
+                  <button class="btn btn--sm btn--primary" data-view-details>View Details</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web java" data-reveal="fade-up">
+            <div class="project-card__inner">
+              <div class="project-card__thumb">
+                <svg viewBox="0 0 400 220" class="project-thumb-svg"><rect width="400" height="220" fill="rgba(56,189,248,.08)"/><circle cx="200" cy="110" r="70" fill="none" stroke="#38BDF8" stroke-width="2"/><circle cx="200" cy="110" r="6" fill="#2563EB"/><circle cx="260" cy="80" r="6" fill="#0EA5E9"/><circle cx="150" cy="150" r="6" fill="#38BDF8"/><path d="M200 110 L260 80 M200 110 L150 150" stroke="#38BDF8" stroke-width="1.5"/></svg>
+                <span class="project-card__badge">Frontend</span>
+              </div>
+              <div class="project-card__body">
+                <h3>Local City Job</h3>
+                <p>Developed a Local City Job Portal that connects job seekers with employers within a specific city.
+                   The platform allows users to search and apply for local job opportunities, while employers can post, update, and manage job listings. 
+                  The application provides a user-friendly interface for efficient job searching and recruitment.</p>
+                <div class="project-card__tech">
+                  <span class="tech-badge">HTML5</span>
+                  <span class="tech-badge">CSS3</span>
+                  <span class="tech-badge">Javascrip</span>
+                </div>
+                <div class="project-card__actions">
+                  <a href="https://github.com/Arch-05/CityJobs" class="btn btn--sm btn--outline" target="_blank" rel="noopener">GitHub</a>
+                  <a href="https://arch-05.github.io/CityJobs/" class="btn btn--sm btn--secondary" target="_blank" rel="noopener">Live Demo</a>
+                  <button class="btn btn--sm btn--primary" data-view-details>View Details</button>
+                </div>
+              </div>
+            </div>
+          </article>
+          
+
+        </div>
+
+        <p class="projects__empty" id="projectsEmpty" hidden>No projects match your search.</p>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- EDUCATION JOURNEY              -->
+    <!-- ============================= -->
+    <section id="education" class="education section">
+      <div class="container">
+        <p class="section-eyebrow" data-reveal="fade-up">My Journey</p>
+        <h2 class="section-title" data-reveal="fade-up">Education</h2>
+
+        <div class="timeline">
+          <div class="timeline__item" data-reveal="fade-right">
+            <div class="timeline__dot"></div>
+            <div class="glass-card timeline__card">
+              <span class="timeline__duration">2016 – 2018</span>
+              <h3>Secondary School</h3>
+              <p class="timeline__meta">State Board Secondary School</p>
+              <p class="timeline__marks">Percentage: 91.00%</p>
+              <p>🏆Achievements <br/>
+                Runner-Up School Athletics (Running Competition)<br/>
+
+                Secured 2nd Place in the Annual School Running Competition.
+                Demonstrated discipline, dedication, and competitive spirit.<br/>
+
+                Academic Merit<br/>
+                Ranked 3rd in the class during school, reflecting consistent academic performance..</p>
+            </div>
+          </div>
+
+          <div class="timeline__item" data-reveal="fade-left">
+            <div class="timeline__dot"></div>
+            <div class="glass-card timeline__card">
+              <span class="timeline__duration">2018 – 2021</span>
+              <h3>Diploma in Computer Engineering</h3>
+              <p class="timeline__meta">Government Polytechnic</p>
+              <p class="timeline__marks">Percentage: 85.00%</p>
+              <p> 🏆 Achievement<br/>🥈 Runner-Up – Basketball Tournament (Diploma)
+Secured 2nd Place in the Inter-College Basketball Tournament during my Diploma.<br/>
+Developed teamwork, leadership, communication, and decision-making skills under pressure.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item" data-reveal="fade-right">
+            <div class="timeline__dot"></div>
+            <div class="glass-card timeline__card">
+              <span class="timeline__duration">2021 – 2026</span>
+              <h3>Bachelor of Technology — Computer Science Engineering</h3>
+              <p class="timeline__meta">Bramhadevdada Mane institue of Technology</p>
+              <p class="timeline__marks">CGPA: 9.00 (till 3rd Year)</p>
+              <p> 🏆 Achievements & Leadership<br/>
+                  🎓 Student Council Secretary<br/>
+
+                 - Elected as the Secretary of the Student Council Committee.<br/>
+                 -  Coordinated student activities and college events.</pbr/>
+                 -  Worked closely with faculty members and student representatives.<br/>
+                 - Strengthened leadership, communication, and organizational skills.<br/>
+                  💼 Training & Placement Cell Volunteer<br/>
+
+                  Training & Placement Department<br/>
+
+                 - Assisted the Training & Placement Cell in organizing placement drives.<br/>
+                 - Coordinated with recruiters, faculty, and students during campus recruitment activities.<br/>
+                 - Helped manage placement-related events and documentation.<br/>
+                 - Developed teamwork, professionalism, and event management skills.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- ACHIEVEMENTS                   -->
+    <!-- ============================= -->
+    <section id="achievements" class="achievements section">
+      <div class="container">
+        <p class="section-eyebrow" data-reveal="fade-up">Milestones</p>
+        <h2 class="section-title" data-reveal="fade-up">Achievements</h2>
+
+        <div class="achievements__grid">
+          <div class="glass-card achievement-card" data-reveal="fade-up">
+            <span class="achievement-card__icon">🛠️</span>
+            <h3>Completed Web Development Projects</h3>
+            <p>Built and deployed multiple full-stack projects using PHP, MySQL and modern front-end practices.</p>
+          </div>
+          <div class="glass-card achievement-card" data-reveal="fade-up">
+            <span class="achievement-card__icon">☕</span>
+            <h3>Strong Foundation in Java</h3>
+            <p>Developed solid core Java skills through coursework and independent practice projects.</p>
+          </div>
+          <div class="glass-card achievement-card" data-reveal="fade-up">
+            <span class="achievement-card__icon">🧠</span>
+            <h3>Learning Data Structures</h3>
+            <p>Consistently solving DSA problems to sharpen problem-solving and interview readiness.</p>
+          </div>
+          <div class="glass-card achievement-card" data-reveal="fade-up">
+            <span class="achievement-card__icon">📈</span>
+            <h3>Consistent Academic Performance</h3>
+            <p>Maintained a strong CGPA throughout school, diploma and engineering studies.</p>
+          </div>
+          <div class="glass-card achievement-card" data-reveal="fade-up">
+            <span class="achievement-card__icon">🏫</span>
+            <h3>College Technical Participation</h3>
+            <p>Actively participated in college hackathons, technical events and coding clubs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- CERTIFICATES                   -->
+    <!-- ============================= -->
+    <section id="certificates" class="certificates section">
+      <div class="container">
+        <p class="section-eyebrow" data-reveal="fade-up">Proof of Learning</p>
+        <h2 class="section-title" data-reveal="fade-up">Certificates</h2>
+
+        <div class="certificates__grid">
+          <div class="glass-card certificate-card" data-reveal="fade-up">
+            <span class="certificate-card__icon">📜</span>
+            <h3>Java Programming</h3>
+            <p class="certificate-card__meta">Platform: Vjtech Academy</p>
+            <a href="assets/java.png" class="btn btn--sm btn--outline" target="_blank" rel="noopener">View Certificate</a>
+          </div>
+          <div class="glass-card certificate-card" data-reveal="fade-up">
+            <span class="certificate-card__icon">📜</span>
+            <h3>Data Structure(Basic)</h3>
+            <p class="certificate-card__meta">Platform: Vjtech Academy</p>
+            <a href="assets/DSU.png" class="btn btn--sm btn--outline" target="_blank" rel="noopener">View Certificate</a>
+          </div>
+          <div class="glass-card certificate-card" data-reveal="fade-up">
+            <span class="certificate-card__icon">📜</span>
+            <h3>Cpp</h3>
+            <p class="certificate-card__meta">Platform: Vjtech Academy</p>
+            <a href="assets/Cpp.png" class="btn btn--sm btn--outline" target="_blank" rel="noopener">View Certificate</a>
+          </div>
+          <div class="glass-card certificate-card" data-reveal="fade-up">
+            <span class="certificate-card__icon">📜</span>
+            <h3>Git and Github</h3>
+            <p class="certificate-card__meta">Platform: Vjtech Academy</p>
+            <a href="assets/git.png" class="btn btn--sm btn--outline" target="_blank" rel="noopener">View Certificate</a>
+          </div>
+           <div class="glass-card certificate-card" data-reveal="fade-up">
+            <span class="certificate-card__icon">📜</span>
+            <h3>Javascript</h3>
+            <p class="certificate-card__meta">Platform: Vjtech Academy</p>
+            <a href="assets/Js.png" class="btn btn--sm btn--outline" target="_blank" rel="noopener">View Certificate</a>
+          </div>
+           <div class="glass-card certificate-card" data-reveal="fade-up">
+            <span class="certificate-card__icon">📜</span>
+            <h3>Php</h3>
+            <p class="certificate-card__meta">Platform: Vjtech Academy</p>
+            <a href="assets/PHP.png" class="btn btn--sm btn--outline" target="_blank" rel="noopener">View Certificate</a>
+          </div>
+           <div class="glass-card certificate-card" data-reveal="fade-up">
+            <span class="certificate-card__icon">📜</span>
+            <h3>Design Fundamentals with AI</h3>
+            <p class="certificate-card__meta">Platform: Adobe</p>
+            <a href="assets/design fundamentals.jpg" class="btn btn--sm btn--outline" target="_blank" rel="noopener">View Certificate</a>
+          </div>
+           <div class="glass-card certificate-card" data-reveal="fade-up">
+            <span class="certificate-card__icon">📜</span>
+            <h3>Android</h3>
+            <p class="certificate-card__meta">Platform: Vjtech Academy</p>
+            <a href="assets/Android.png" class="btn btn--sm btn--outline" target="_blank" rel="noopener">View Certificate</a>
+          </div>
+           <div class="certificates__grid">
+          <div class="glass-card certificate-card" data-reveal="fade-up">
+            <span class="certificate-card__icon">📜</span>
+            <h3>Gen AI Powered Data Analyst Job Simulation</h3>
+            <p class="certificate-card__meta">Platform: TATA</p>
+            <a href="assets/gen Ai.jpg" class="btn btn--sm btn--outline" target="_blank" rel="noopener">View Certificate</a>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    
+    </section>
+
+    
+
+    <!-- ============================= -->
+    <!-- CONTACT                        -->
+    <!-- ============================= -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="contact__grid">
+          <div class="contact__intro" data-reveal="fade-right">
+            <p class="section-eyebrow">Get In Touch</p>
+            <h2 class="section-title">Let's Build Something Amazing Together</h2>
+            <p class="contact__desc">
+              I'm actively looking for internship and software development opportunities.
+              Feel free to reach out.
+            </p>
+            <div class="contact__actions">
+              <a href="mailto:archanavhandre05@example.com" class="btn btn--primary btn--ripple">Email Me</a>
+              <a href="assets/resume.pdf" class="btn btn--secondary btn--ripple" download>Download Resume</a>
+              <a href="www.linkedin.com/in/archana-v-98332b258/" target="_blank" rel="noopener" class="btn btn--outline btn--ripple">LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="glass-card contact__card" data-reveal="fade-left">
+            <ul class="contact__list">
+              <li>
+                <span class="contact__list-icon">✉️</span>
+                <div><span>Email</span><strong>archanavhandre05@example.com</strong></div>
+              </li>
+              <li>
+                <span class="contact__list-icon">📱</span>
+                <div><span>Phone</span><strong>+91 9175640106</strong></div>
+              </li>
+              <li>
+                <span class="contact__list-icon">📍</span>
+                <div><span>Location</span><strong>India</strong></div>
+              </li>
+            </ul>
+            <div class="contact__socials">
+              <a href="www.linkedin.com/in/archana-v-98332b258" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">LinkedIn</a>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================= -->
+  <!-- FOOTER                         -->
+  <!-- ============================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 Archana Vhandre</p>
+      <p class="footer__credit">Designed &amp; Developed by Archana Vhandre</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Project details modal -->
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel glass-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" data-close-modal aria-label="Close">&times;</button>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div id="modalTech" class="project-card__tech"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
